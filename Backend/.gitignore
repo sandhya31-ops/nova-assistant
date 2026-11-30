@@ -1,0 +1,26 @@
+.env
+node_modules/
+# Local logs
+*.log
+Backend/nova-error.txt
+Backend/nova-output.txt
+
+# Dependencies
+node_modules/
+Backend/node_modules/
+
+# Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+Backend/nova-error.txt
+Backend/nova-output.txt
+.env
+.env.*
+!.env.example
+
+node_modules/
+nova-error.txt
+nova-output.txt
+*.log
